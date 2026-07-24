@@ -32,6 +32,7 @@ jobs:
           path: assignment
           persist-credentials: false
           allow-unsafe-pr-checkout: true
+          submodules: false
 
       # Checkout the grading workflow scripts
       - name: Checkout workflow scripts
